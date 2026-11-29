@@ -6,39 +6,25 @@
 }:
 
 let
-  inherit (builtins) mapAttrs;
   adios = import sources.adios;
   # adios = import ~/Documents/repos/adios;
   adios-wrappers = import sources.adios-wrappers { inherit adios; };
   # adios-wrappers = import ~/Documents/projects/adios-wrappers { inherit adios; };
 
-  # See the adios docs on this:
-  # https://github.com/llakala/lladios/blob/main/doc/src/lib/inject/index.md
   root = {
     modules = adios.lib.inject [
       adios-wrappers
       (adios.lib.importModules { directory = ./.; })
+      {
+        nixpkgs = {
+          options.pkgs.default = pkgs;
+        };
+        self = {
+          options.myLib.default = myLib;
+          options.packages.default = packages;
+        };
+      }
     ];
   };
-
-  tree = adios root {
-    options = {
-      "/nixpkgs" = {
-        inherit pkgs;
-      };
-      "/self" = {
-        inherit myLib packages;
-      };
-    };
-  };
 in
-mapAttrs (
-  _: module:
-  if module ? __functor then
-    module.args
-    // {
-      call = { inherit (module) __functor; };
-    }
-  else
-    module.args
-) tree.modules
+(adios.eval root).modules

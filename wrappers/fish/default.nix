@@ -1,4 +1,4 @@
-{ await, ... }: {
+_: {
   options = {
     completionsFiles.default = [
       ./completions/nix-build.fish
@@ -17,10 +17,7 @@
       ];
     };
     interactiveShellInit = {
-      default = await (prev: ''
-        ${prev}
-        ${builtins.readFile ./config.fish}
-      '');
+      default = builtins.readFile ./config.fish;
       mutators = [
         "/fzf"
         "/kitty"

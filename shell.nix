@@ -20,7 +20,7 @@ pkgs.mkShellNoCC {
     wrappers.fish.result
     wrappers.less.result
     wrappers.bat.result
-    (wrappers.neovim.call { devMode = true; })
+    (wrappers.neovim { devMode = true; })
     packages.satod
     packages.evalue
     menu.imanpu

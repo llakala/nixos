@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "eaf4a4742c8019270e2da1c0cee1b3420c72e559",
-      "url": "https://github.com/llakala/adios/archive/eaf4a4742c8019270e2da1c0cee1b3420c72e559.tar.gz",
-      "hash": "sha256-+Dq7rgCnQdvFQzYmbkd0C9lDKLqsj1qAdkMSBK4PVZM="
+      "revision": "a0bf61f29eb72e2e2b2c32940d36999d5a21bfad",
+      "url": "https://github.com/llakala/adios/archive/a0bf61f29eb72e2e2b2c32940d36999d5a21bfad.tar.gz",
+      "hash": "sha256-acHvTqsaDWksXGrgp3e2mPCf9CIoy/VfCJiY8ewiSAY="
     },
     "adios-wrappers": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "22ebaf40a33c73a11cda9c97788c0133ae94f919",
-      "url": "https://github.com/llakala/adios-wrappers/archive/22ebaf40a33c73a11cda9c97788c0133ae94f919.tar.gz",
-      "hash": "sha256-stX/kUPxE97fWDHc0AKfpGkVmNwG81Avr4smkzkjZVg="
+      "revision": "718e5edbe70552d3137694a3ca922ebf770e8fed",
+      "url": "https://github.com/llakala/adios-wrappers/archive/718e5edbe70552d3137694a3ca922ebf770e8fed.tar.gz",
+      "hash": "sha256-VwfH23W+EjKhq/F6mVqTg5+SDeCVae7M7NmW0vR83hs="
     },
     "home-manager": {
       "type": "Git",
@@ -35,9 +35,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b56bcd042b5e69ad188eca20d9bec1bfbf3dd453",
-      "url": "https://github.com/nix-community/home-manager/archive/b56bcd042b5e69ad188eca20d9bec1bfbf3dd453.tar.gz",
-      "hash": "sha256-xkRZ+PcPWaAyf9YrEBszYD5w2S6/Ac2tIfsufzd4dEQ="
+      "revision": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+      "url": "https://github.com/nix-community/home-manager/archive/5f5abf5eb8de62d954232f3797b5bf4505656b91.tar.gz",
+      "hash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ="
     },
     "menu": {
       "type": "Git",
@@ -61,16 +61,16 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "97a30ee0974b815496bec7b136af6b945bd65aef",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/97a30ee0974b815496bec7b136af6b945bd65aef.tar.gz",
-      "hash": "sha256-0mlYwyAv7lUDD6HBgPMqBXjMcIfIZBsLryNnkspeIGs="
+      "revision": "ec39df522f291a1da3bee80d3ff67d99c57a17b0",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/ec39df522f291a1da3bee80d3ff67d99c57a17b0.tar.gz",
+      "hash": "sha256-9QjYnidlKg7EtcPkr07D3epP7I1WuVBfA5nk47+I5dc="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1125864.2786a2a72088/nixexprs.tar.xz",
-      "hash": "sha256-pAEASBc6wof0S58XcSEdZoQ2iFQDkCnZwH+wFLrkd1Q="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.xz",
+      "hash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk="
     },
     "plasma-manager": {
       "type": "Git",
