@@ -30,24 +30,59 @@ require("mini.ai").setup({
   },
 })
 
-local function goto_tobj(dir, method)
-  local char = vim.fn.getcharstr()
-  MiniAi.move_cursor(dir, "a", char, { n_times = vim.v.count1, search_method = method })
+local function tobj_exists(method, type, char)
+  char = char or vim.fn.getcharstr()
+  local opts = { n_times = vim.v.count1, search_method = method }
+  return MiniAi.find_textobject(type, char, opts) ~= nil
 end
 
--- "go <right> to start"
-vim.keymap.set({ "o", "x" }, "gls", function()
-  goto_tobj("left", "next")
+local function goto_tobj(dir, method, type, char)
+  char = char or vim.fn.getcharstr()
+  local opts = { n_times = vim.v.count1, search_method = method }
+  MiniAi.move_cursor(dir, type, char, opts)
+end
+
+-- Goto end of previous textobject
+-- mnemonic: h to move left
+vim.keymap.set({ "o", "x" }, "gh", function()
+  -- Enable visual mode so that `l` at EOL still includes the
+  -- newline.
+  -- Since visual mode is inclusive, move one character to the left (over
+  -- newlines if necessary) to not include the current character
+  local prev = vim.o.whichwrap
+  vim.o.whichwrap = "hl"
+  vim.cmd("normal! hv")
+  local char = vim.fn.getcharstr()
+  if tobj_exists("prev", "a", char) then
+    goto_tobj("right", "prev", "a", char)
+    vim.cmd("normal! l")
+  else
+    -- Undo `hv` so the range is empty
+    vim.cmd("normal! vl")
+  end
+  vim.o.whichwrap = prev
 end)
--- "go <right> to end"
-vim.keymap.set({ "o", "x" }, "gle", function()
-  goto_tobj("right", "cover_or_next")
+
+-- Goto start of next textobject
+-- mnemonic: l for moving right
+vim.keymap.set({ "o", "x" }, "gl", function()
+  goto_tobj("left", "next", "a")
 end)
--- "go <left> to start"
-vim.keymap.set({ "o", "x" }, "ghs", function()
-  goto_tobj("left", "cover_or_prev")
+
+-- Goto start of surrounding textobject
+-- mnemonic: b for begin
+vim.keymap.set({ "o", "x" }, "gs", function()
+  goto_tobj("left", "cover", "i")
 end)
--- "go <left> to end"
-vim.keymap.set({ "o", "x" }, "ghe", function()
-  goto_tobj("right", "prev")
+
+-- Goto end of surrounding textobject
+-- mnemonic: e for end
+vim.keymap.set({ "o", "x" }, "ge", function()
+  -- Make motion inclusive
+  vim.cmd("normal! v")
+  goto_tobj("right", "cover", "i")
 end)
+
+-- Sentence textobject moved to S
+vim.keymap.set({ "o", "x" }, "iS", "is")
+vim.keymap.set({ "o", "x" }, "aS", "as")
