@@ -2,6 +2,7 @@ local conform = require("conform")
 
 local whitelisted_paths = {
   "/Documents/repos/nixpkgs",
+  "/Documents/repos/adios",
 }
 local blacklisted_paths = {
   "/Documents/repos",
