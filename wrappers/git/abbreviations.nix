@@ -30,7 +30,10 @@
 
   p = "git push";
   gfs = "git force"; # Force push via custom alias
+
   gfe = "git fetch";
+  gfeum = "git fetch upstream main";
+  gfeuma = "git fetch upstream master";
 
   gpl = "git pull";
   gplum = "git pull upstream main";
