@@ -62,17 +62,31 @@ vim.keymap.set("n", "cy", "c")
 vim.keymap.set("n", "cY", "C")
 vim.keymap.set("x", "C", "c")
 
+-- If the provided motion succeeds, push the current position to the tagstack
+local function push_tag(motion)
+  local from = vim.fn.getpos(".")
+  from[1] = vim.api.nvim_get_current_buf() -- we'll change buffer, so buf can't be zero
+  local tagname = vim.fn.expand("<cword>")
+  vim.cmd("normal! " .. motion) -- if this fails, function exits
+  local entry = {
+    tagname = tagname,
+    from = from,
+  }
+  vim.fn.settagstack(0, { items = { entry } }, "t")
+end
+
 -- Jump to definition, and set the tagstack.
 vim.keymap.set("n", "gd", function()
   if #vim.fn.tagfiles() ~= 0 then
-    return "<C-]>"
+    vim.cmd("normal! " .. vim.keycode("<C-]>"))
   else
-    local tagname = vim.fn.expand("<cword>")
-    local entry = { tagname = tagname, from = vim.fn.getpos(".") }
-    vim.fn.settagstack(vim.api.nvim_get_current_win(), { items = { entry } }, "t")
-    return "gd"
+    push_tag("gd")
   end
-end, { expr = true })
+end)
+
+vim.keymap.set("n", "gf", function()
+  push_tag("gf")
+end)
 
 -- Mnemonic: "go back"
 vim.keymap.set("n", "gb", "<C-T>")
