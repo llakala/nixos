@@ -1,11 +1,11 @@
 -- Slightly modified version of https://github.com/dohsimpson/vim-macroeditor
--- Uses `keytrans` and `replace_termcodes` to make it easier to edit control
--- characters - see my comment at https://github.com/dohsimpson/vim-macroeditor/issues/1#issuecomment-3290046720
--- about it
+-- Uses `keytrans` and `nvim_replace_termcodes` to make it easier to edit
+-- control characters - see my comment at
+-- https://github.com/dohsimpson/vim-macroeditor/issues/1#issuecomment-3290046720
 vim.cmd([[
   function! YankToRegister()
     let contents = getline(".")
-    call setreg(b:registername, v:lua.vim.api.nvim_replace_termcodes(contents, 1, 0, 1))
+    call setreg(b:registername, nvim_replace_termcodes(contents, 1, 0, 1))
   endfunction
 
   function! OpenMacroEditorWindow(registername)
