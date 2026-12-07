@@ -1,11 +1,14 @@
 { pkgs, ... }:
 
 let
-  # shrinks closure, since by default, this includes other jdks for old mc
-  # versions
+  # shrinks closure, since by default, this includes other jdks
   myPrism = pkgs.prismlauncher.override {
-    jdks = [ pkgs.jdk25 ];
+    jdks = [
+      pkgs.jdk25
+      pkgs.jdk21
+    ];
   };
-in {
+in
+{
   environment.systemPackages = [ myPrism ];
 }
