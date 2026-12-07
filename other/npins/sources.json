@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "e1639a57acf3223f86a2849b3f16a68120b5e1c2",
-      "url": "https://github.com/llakala/adios/archive/e1639a57acf3223f86a2849b3f16a68120b5e1c2.tar.gz",
-      "hash": "sha256-2fwSXg1cDy9EhyHb2aRsK+FLhxHRqhdu91UmAX68qSc="
+      "revision": "57b787b56cd262eb7cc39d3ff7732c0384c4181d",
+      "url": "https://github.com/llakala/adios/archive/57b787b56cd262eb7cc39d3ff7732c0384c4181d.tar.gz",
+      "hash": "sha256-7OPe3+oXqnTJYKpOA2GT+yf32PAMNo9zPL6ekGsliMI="
     },
     "adios-wrappers": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "718e5edbe70552d3137694a3ca922ebf770e8fed",
-      "url": "https://github.com/llakala/adios-wrappers/archive/718e5edbe70552d3137694a3ca922ebf770e8fed.tar.gz",
-      "hash": "sha256-VwfH23W+EjKhq/F6mVqTg5+SDeCVae7M7NmW0vR83hs="
+      "revision": "368f750d44ff491ba5e537d4ae6ed871b73f09e7",
+      "url": "https://github.com/llakala/adios-wrappers/archive/368f750d44ff491ba5e537d4ae6ed871b73f09e7.tar.gz",
+      "hash": "sha256-5boqgFrUtYendejASTo90MgA//DQZQf6X1Yb93aiMNE="
     },
     "home-manager": {
       "type": "Git",
@@ -35,9 +35,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
-      "url": "https://github.com/nix-community/home-manager/archive/782454e2b534532bf0dfbd23227cd9c98a7a7f28.tar.gz",
-      "hash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw="
+      "revision": "f06f91ad43ac40f9919a32d671feff3777260870",
+      "url": "https://github.com/nix-community/home-manager/archive/f06f91ad43ac40f9919a32d671feff3777260870.tar.gz",
+      "hash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs="
     },
     "menu": {
       "type": "Git",
@@ -61,9 +61,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "274a526859231d19c0de183ffb3b97857461b6c8",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/274a526859231d19c0de183ffb3b97857461b6c8.tar.gz",
-      "hash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo="
+      "revision": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1.tar.gz",
+      "hash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk="
     },
     "nixpkgs": {
       "type": "Channel",
