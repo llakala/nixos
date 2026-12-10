@@ -37,7 +37,7 @@
     # commands specifically for nix
     nixfmt
     nix-inspect
-    nix-output-monitor # NOT CALLED NOM
+    rom
     nix-diff
     nix-tree
   ];
