@@ -17,8 +17,8 @@
         src = fetchFromGitHub {
           owner = "neovim";
           repo = "neovim";
-          rev = "3ef56c5fccd6e8c861857bf8b38f50c6472e7005";
-          hash = "sha256-ZlsJbuFJsKJASVvC9Y7ygKU708avIJHDK4KiDlbmiPc=";
+          rev = "86236946a1e5b5b3e1e998dd4799e7391f3d3cc9";
+          hash = "sha256-1aaIuglv6tpqAwU6jmeHN/HmxEQLODws2QHPlvPG6fY=";
         };
         patches = (oldAttrs.patches or []) ++ [
           ./patches/better-e-binding.patch
