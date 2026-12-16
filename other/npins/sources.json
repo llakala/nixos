@@ -35,9 +35,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
-      "url": "https://github.com/nix-community/home-manager/archive/24e60be4c1e46ad242ef55631be1eabcb5f4065e.tar.gz",
-      "hash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY="
+      "revision": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+      "url": "https://github.com/nix-community/home-manager/archive/e101d9a9c6366e12006d2e540d8491b6396fe568.tar.gz",
+      "hash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY="
     },
     "menu": {
       "type": "Git",
@@ -61,16 +61,16 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
-      "url": "https://github.com/NixOS/nixos-hardware/archive/14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1.tar.gz",
-      "hash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk="
+      "revision": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
+      "url": "https://github.com/NixOS/nixos-hardware/archive/30df15cf202a5afb53eb10139ae6b8dc7ab2c920.tar.gz",
+      "hash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.xz",
-      "hash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.xz",
+      "hash": "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI="
     },
     "plasma-manager": {
       "type": "Git",
@@ -81,9 +81,9 @@
       },
       "branch": "trunk",
       "submodules": false,
-      "revision": "a19a2a029fa180911bd89c554dca1616e10f4c1d",
-      "url": "https://github.com/nix-community/plasma-manager/archive/a19a2a029fa180911bd89c554dca1616e10f4c1d.tar.gz",
-      "hash": "sha256-jZhZkzAwc7f3exzcTDJWP2WCAchCv0iNC3UF/QsahdQ="
+      "revision": "d6a5bbf2124e734318b295fc6ed482611bf210dc",
+      "url": "https://github.com/nix-community/plasma-manager/archive/d6a5bbf2124e734318b295fc6ed482611bf210dc.tar.gz",
+      "hash": "sha256-Z0iM55+w5aV4in4HWxaW59f2GmDpcpD6imwwUJmgbzg="
     }
   },
   "version": 8
