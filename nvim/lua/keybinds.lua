@@ -29,11 +29,13 @@ end
 -- one to the right. I prefer this, as I use i more than a. Helix-style!
 vim.keymap.set("i", "<Esc>", "<Right><Esc>")
 
--- <Esc> to clear search highlights, remove multiple cursors, etc
+-- <Esc> to clear search highlights, but _not_ remove cursors (I have qd for
+-- that)
 vim.keymap.set("n", "<Esc>", function()
   vim.lsp.buf.clear_references()
-  return "<C-l>"
-end, { remap = true, expr = true })
+  vim.cmd.nohlsearch()
+  vim.cmd.diffupdate()
+end)
 
 vim.keymap.set("n", "U", "<C-r>", { desc = "Redo" })
 

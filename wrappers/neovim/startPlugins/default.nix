@@ -6,6 +6,7 @@ in
   # Custom plugins
   canola-collection = callPackage ./canola-collection.nix {};
   canola-nvim = callPackage ./canola-nvim.nix {};
+  cursor-control-nvim = callPackage ./cursor-control-nvim.nix {};
   Colorizer = callPackage ./Colorizer.nix {};
   fFtT-highlights-nvim = callPackage ./fFtT-highlights-nvim.nix {};
   mini-ai = callPackage ./mini-ai/package.nix {};
