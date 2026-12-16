@@ -14,4 +14,4 @@
   pkgs.stylua
   pkgs.nixfmt
 ])
-++ [ inputs.self.packages.sadin ]
+++ [ inputs.custom.packages.sadin ]

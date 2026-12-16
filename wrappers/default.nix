@@ -19,7 +19,7 @@ let
         nixpkgs = {
           options.pkgs.default = pkgs;
         };
-        self = {
+        custom = {
           options.myLib.default = myLib;
           options.packages.default = packages;
         };

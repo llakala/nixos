@@ -2,7 +2,7 @@
 {
   inputs = {
     nixpkgs.from = { parent }: parent.nixpkgs;
-    self.from = { parent }: parent.self;
+    custom.from = { parent }: parent.custom;
     kitty.from = { parent }: parent.kitty;
   };
 

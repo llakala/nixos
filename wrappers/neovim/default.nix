@@ -2,7 +2,7 @@
 
 {
   inputs = {
-    self.from = { parent }: parent.self;
+    custom.from = { parent }: parent.custom;
   };
 
   options = {
